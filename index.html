@@ -168,8 +168,67 @@
         </details>
       </div>
       <div class="result-block">
-        <h3>Video style transfer</h3>
+        <h3 id="video-examples">Video style transfer</h3>
         <p>Temporal layers and Harmonious Consistency loss encourage coherence between frames while preserving the transferred style.</p>
+        <div class="video-examples">
+          <article class="video-example" aria-labelledby="marbling-title">
+            <h4 id="marbling-title">Pink marbling</h4>
+            <video controls playsinline loop preload="none" width="512" height="512"
+                   poster="./static/videos/fast/marbling-poster.jpg" aria-labelledby="marbling-title" aria-describedby="marbling-note">
+              <source src="./static/videos/fast/marbling.mp4" type="video/mp4">
+              <a href="./static/videos/fast/marbling.mp4">Open the pink marbling video</a>
+            </video>
+            <div class="video-references">
+              <figure>
+                <img src="./static/videos/fast/marbling-input.jpg" width="320" height="136" alt="A hand gripping a carved metal handle" loading="lazy">
+                <figcaption>Input frame</figcaption>
+              </figure>
+              <figure>
+                <img src="./static/videos/fast/marbling-style.jpg" width="256" height="256" alt="Swirls of pink, lilac and white" loading="lazy">
+                <figcaption>Style reference</figcaption>
+              </figure>
+            </div>
+            <p id="marbling-note">The stylized sequence shown in Figure 5.</p>
+          </article>
+          <article class="video-example" aria-labelledby="portrait-title">
+            <h4 id="portrait-title">Geometric portrait</h4>
+            <video controls playsinline loop preload="none" width="512" height="512"
+                   poster="./static/videos/fast/portrait-poster.jpg" aria-labelledby="portrait-title" aria-describedby="portrait-note">
+              <source src="./static/videos/fast/portrait.mp4" type="video/mp4">
+              <a href="./static/videos/fast/portrait.mp4">Open the geometric portrait video</a>
+            </video>
+            <div class="video-references">
+              <figure>
+                <img src="./static/videos/fast/portrait-input.jpg" width="320" height="320" alt="A smiling man outdoors" loading="lazy">
+                <figcaption>Input frame</figcaption>
+              </figure>
+              <figure>
+                <img src="./static/videos/fast/portrait-style.jpg" width="320" height="278" alt="Angular blocks of teal, coral and cream" loading="lazy">
+                <figcaption>Style reference</figcaption>
+              </figure>
+            </div>
+            <p id="portrait-note">Angular patches of color follow the movement of the face.</p>
+          </article>
+          <article class="video-example" aria-labelledby="shoreline-title">
+            <h4 id="shoreline-title">At the shoreline</h4>
+            <video controls playsinline loop preload="none" width="512" height="512"
+                   poster="./static/videos/fast/shoreline-poster.jpg" aria-labelledby="shoreline-title" aria-describedby="shoreline-note">
+              <source src="./static/videos/fast/shoreline.mp4" type="video/mp4">
+              <a href="./static/videos/fast/shoreline.mp4">Open the at the shoreline video</a>
+            </video>
+            <div class="video-references">
+              <figure>
+                <img src="./static/videos/fast/shoreline-input.jpg" width="320" height="320" alt="A person standing beside the sea" loading="lazy">
+                <figcaption>Input frame</figcaption>
+              </figure>
+              <figure>
+                <img src="./static/videos/fast/shoreline-style.jpg" width="320" height="255" alt="Flat yellow, red and blue shapes" loading="lazy">
+                <figcaption>Style reference</figcaption>
+              </figure>
+            </div>
+            <p id="shoreline-note">A yellow sky and red silhouette carry through the clip as the figure moves.</p>
+          </article>
+        </div>
         <figure class="paper-figure">
           <a class="figure-link" href="./static/images/fast/video-results.jpg" target="_blank" rel="noopener" aria-label="Enlarge: Sequences of stylized video frames produced by FAST with multiple artistic styles.">
             <img width="2972" height="1538" src="./static/images/fast/video-results-1440.jpg"
