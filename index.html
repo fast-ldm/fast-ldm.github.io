@@ -82,7 +82,10 @@
     <section class="teaser container" aria-label="FAST at a glance">
       <figure class="paper-figure">
           <a class="figure-link" href="./static/images/fast/overview.jpg" target="_blank" rel="noopener" aria-label="Enlarge: Comparison of FAST stylization with depth, segmentation, edge, and combined control against previous methods.">
-            <img width="648" height="190" src="./static/images/fast/overview.jpg" alt="Comparison of FAST stylization with depth, segmentation, edge, and combined control against previous methods." fetchpriority="high">
+            <img width="2962" height="864" src="./static/images/fast/overview-1440.jpg"
+                 srcset="./static/images/fast/overview-720.jpg 720w, ./static/images/fast/overview-1440.jpg 1440w, ./static/images/fast/overview.jpg 2962w"
+                 sizes="(max-width: 700px) calc(100vw - 3rem), (max-width: 1148px) calc(100vw - 5rem), 1066px"
+                 alt="Comparison of FAST stylization with depth, segmentation, edge, and combined control against previous methods." fetchpriority="high">
             <span class="figure-zoom" aria-hidden="true">View full size ↗</span>
           </a>
           <figcaption><strong>One content image, multiple ways to stylize.</strong> FAST combines a style reference with depth, segmentation, and edge guidance. Figure 1 from the paper.</figcaption>
@@ -108,7 +111,10 @@
         <p class="section-intro">Content and style encoders condition the diffusion U-Net. Style-Adapters inject structural guidance, while temporal layers extend the framework from images to videos.</p>
         <figure class="paper-figure">
           <a class="figure-link" href="./static/images/fast/framework.jpg" target="_blank" rel="noopener" aria-label="Enlarge: FAST architecture with content and style encoders, Style-Adapters, a diffusion U-Net, temporal layers, and a decoder.">
-            <img width="648" height="299" src="./static/images/fast/framework.jpg" alt="FAST architecture with content and style encoders, Style-Adapters, a diffusion U-Net, temporal layers, and a decoder." loading="lazy" decoding="async">
+            <img width="2936" height="1335" src="./static/images/fast/framework-1440.jpg"
+                 srcset="./static/images/fast/framework-720.jpg 720w, ./static/images/fast/framework-1440.jpg 1440w, ./static/images/fast/framework.jpg 2936w"
+                 sizes="(max-width: 700px) calc(100vw - 3rem), (max-width: 1148px) calc(100vw - 5rem), 1066px"
+                 alt="FAST architecture with content and style encoders, Style-Adapters, a diffusion U-Net, temporal layers, and a decoder." loading="lazy" decoding="async">
             <span class="figure-zoom" aria-hidden="true">View full size ↗</span>
           </a>
           <figcaption><strong>Framework overview.</strong> Style-Adapters align control signals with the diffusion backbone; temporal layers support video stylization. Figure 2 from the paper.</figcaption>
@@ -124,7 +130,10 @@
         <p>FAST transfers the appearance of a style reference while retaining the structure of the content image.</p>
         <figure class="paper-figure">
           <a class="figure-link" href="./static/images/fast/image-results.jpg" target="_blank" rel="noopener" aria-label="Enlarge: Qualitative comparison of FAST and other arbitrary image style transfer methods across content and style pairs.">
-            <img width="648" height="412" src="./static/images/fast/image-results.jpg" alt="Qualitative comparison of FAST and other arbitrary image style transfer methods across content and style pairs." loading="lazy" decoding="async">
+            <img width="3000" height="1904" src="./static/images/fast/image-results-1440.jpg"
+                 srcset="./static/images/fast/image-results-720.jpg 720w, ./static/images/fast/image-results-1440.jpg 1440w, ./static/images/fast/image-results.jpg 3000w"
+                 sizes="(max-width: 700px) calc(100vw - 3rem), (max-width: 1148px) calc(100vw - 5rem), 1066px"
+                 alt="Qualitative comparison of FAST and other arbitrary image style transfer methods across content and style pairs." loading="lazy" decoding="async">
             <span class="figure-zoom" aria-hidden="true">View full size ↗</span>
           </a>
           <figcaption><strong>Image comparisons.</strong> Content images and style references are shown alongside competing methods and FAST. Figure 4 from the paper.</figcaption>
@@ -135,7 +144,10 @@
         <p>Depth, semantic segmentation, and edge maps provide complementary guidance. Their adapters can be combined to customize the result.</p>
         <figure class="paper-figure">
           <a class="figure-link" href="./static/images/fast/control-maps.jpg" target="_blank" rel="noopener" aria-label="Enlarge: FAST image style transfer examples using different structural control maps.">
-            <img width="524" height="332" src="./static/images/fast/control-maps.jpg" alt="FAST image style transfer examples using different structural control maps." loading="lazy" decoding="async">
+            <img width="2982" height="1882" src="./static/images/fast/control-maps-1440.jpg"
+                 srcset="./static/images/fast/control-maps-720.jpg 720w, ./static/images/fast/control-maps-1440.jpg 1440w, ./static/images/fast/control-maps.jpg 2982w"
+                 sizes="(max-width: 700px) calc(100vw - 3rem), (max-width: 1148px) calc(100vw - 5rem), 1066px"
+                 alt="FAST image style transfer examples using different structural control maps." loading="lazy" decoding="async">
             <span class="figure-zoom" aria-hidden="true">View full size ↗</span>
           </a>
           <figcaption><strong>Controllable stylization.</strong> Different control maps guide the structure of the generated image. Figure 7 from the paper.</figcaption>
@@ -145,7 +157,10 @@
           <p>Classifier-free guidance factors and adapter weights offer further control over content preservation and stylization.</p>
           <figure class="paper-figure">
           <a class="figure-link" href="./static/images/fast/control-strength.jpg" target="_blank" rel="noopener" aria-label="Enlarge: FAST stylization results with different classifier-free guidance factors and Style-Adapter weights.">
-            <img width="455" height="296" src="./static/images/fast/control-strength.jpg" alt="FAST stylization results with different classifier-free guidance factors and Style-Adapter weights." loading="lazy" decoding="async">
+            <img width="2953" height="1916" src="./static/images/fast/control-strength-1440.jpg"
+                 srcset="./static/images/fast/control-strength-720.jpg 720w, ./static/images/fast/control-strength-1440.jpg 1440w, ./static/images/fast/control-strength.jpg 2953w"
+                 sizes="(max-width: 700px) calc(100vw - 3rem), (max-width: 1148px) calc(100vw - 5rem), 1066px"
+                 alt="FAST stylization results with different classifier-free guidance factors and Style-Adapter weights." loading="lazy" decoding="async">
             <span class="figure-zoom" aria-hidden="true">View full size ↗</span>
           </a>
           <figcaption><strong>Adjustable guidance.</strong> Varying guidance factors and adapter weights changes the stylization. Figure 8 from the paper.</figcaption>
@@ -153,11 +168,73 @@
         </details>
       </div>
       <div class="result-block">
-        <h3>Video style transfer</h3>
+        <h3 id="video-examples">Video style transfer</h3>
         <p>Temporal layers and Harmonious Consistency loss encourage coherence between frames while preserving the transferred style.</p>
+        <div class="video-examples">
+          <article class="video-example" aria-labelledby="marbling-title">
+            <h4 id="marbling-title">Pink marbling</h4>
+            <video controls playsinline loop preload="none" width="512" height="512"
+                   poster="./static/videos/fast/marbling-poster.jpg" aria-labelledby="marbling-title" aria-describedby="marbling-note">
+              <source src="./static/videos/fast/marbling.mp4" type="video/mp4">
+              <a href="./static/videos/fast/marbling.mp4">Open the pink marbling video</a>
+            </video>
+            <div class="video-references">
+              <figure>
+                <img src="./static/videos/fast/marbling-input.jpg" width="320" height="136" alt="A hand gripping a carved metal handle" loading="lazy">
+                <figcaption>Input frame</figcaption>
+              </figure>
+              <figure>
+                <img src="./static/videos/fast/marbling-style.jpg" width="256" height="256" alt="Swirls of pink, lilac and white" loading="lazy">
+                <figcaption>Style reference</figcaption>
+              </figure>
+            </div>
+            <p id="marbling-note">The stylized sequence shown in Figure 5.</p>
+          </article>
+          <article class="video-example" aria-labelledby="portrait-title">
+            <h4 id="portrait-title">Geometric portrait</h4>
+            <video controls playsinline loop preload="none" width="512" height="512"
+                   poster="./static/videos/fast/portrait-poster.jpg" aria-labelledby="portrait-title" aria-describedby="portrait-note">
+              <source src="./static/videos/fast/portrait.mp4" type="video/mp4">
+              <a href="./static/videos/fast/portrait.mp4">Open the geometric portrait video</a>
+            </video>
+            <div class="video-references">
+              <figure>
+                <img src="./static/videos/fast/portrait-input.jpg" width="320" height="320" alt="A smiling man outdoors" loading="lazy">
+                <figcaption>Input frame</figcaption>
+              </figure>
+              <figure>
+                <img src="./static/videos/fast/portrait-style.jpg" width="320" height="278" alt="Angular blocks of teal, coral and cream" loading="lazy">
+                <figcaption>Style reference</figcaption>
+              </figure>
+            </div>
+            <p id="portrait-note">Angular patches of color follow the movement of the face.</p>
+          </article>
+          <article class="video-example" aria-labelledby="shoreline-title">
+            <h4 id="shoreline-title">At the shoreline</h4>
+            <video controls playsinline loop preload="none" width="512" height="512"
+                   poster="./static/videos/fast/shoreline-poster.jpg" aria-labelledby="shoreline-title" aria-describedby="shoreline-note">
+              <source src="./static/videos/fast/shoreline.mp4" type="video/mp4">
+              <a href="./static/videos/fast/shoreline.mp4">Open the at the shoreline video</a>
+            </video>
+            <div class="video-references">
+              <figure>
+                <img src="./static/videos/fast/shoreline-input.jpg" width="320" height="320" alt="A person standing beside the sea" loading="lazy">
+                <figcaption>Input frame</figcaption>
+              </figure>
+              <figure>
+                <img src="./static/videos/fast/shoreline-style.jpg" width="320" height="255" alt="Flat yellow, red and blue shapes" loading="lazy">
+                <figcaption>Style reference</figcaption>
+              </figure>
+            </div>
+            <p id="shoreline-note">A yellow sky and red silhouette carry through the clip as the figure moves.</p>
+          </article>
+        </div>
         <figure class="paper-figure">
           <a class="figure-link" href="./static/images/fast/video-results.jpg" target="_blank" rel="noopener" aria-label="Enlarge: Sequences of stylized video frames produced by FAST with multiple artistic styles.">
-            <img width="588" height="305" src="./static/images/fast/video-results.jpg" alt="Sequences of stylized video frames produced by FAST with multiple artistic styles." loading="lazy" decoding="async">
+            <img width="2972" height="1538" src="./static/images/fast/video-results-1440.jpg"
+                 srcset="./static/images/fast/video-results-720.jpg 720w, ./static/images/fast/video-results-1440.jpg 1440w, ./static/images/fast/video-results.jpg 2972w"
+                 sizes="(max-width: 700px) calc(100vw - 3rem), (max-width: 1148px) calc(100vw - 5rem), 1066px"
+                 alt="Sequences of stylized video frames produced by FAST with multiple artistic styles." loading="lazy" decoding="async">
             <span class="figure-zoom" aria-hidden="true">View full size ↗</span>
           </a>
           <figcaption><strong>Video results.</strong> Selected frames illustrate stylization across time. Figure 6 from the paper.</figcaption>
